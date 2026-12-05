@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+
+[[mods]]
+modId="servercore"
+version="${file.jarVersion}"
+displayName="Server Core"
+description='''Sistemas proprios do servidor (economia, loja, eventos, bingo...). Somente servidor.'''
+
+[[dependencies.servercore]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.servercore]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5]"
+    ordering="NONE"
+    side="BOTH"
